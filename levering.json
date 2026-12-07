@@ -1,4 +1,5 @@
 {
   "plugin": "Richplant-BV/stagetwo-plugin-tier2",
-  "template": "Richplant-BV/app-template-tier2"
+  "template": "Richplant-BV/app-template-tier2",
+  "templateOpenbaar": "Richplant-BV/app-template-tier2-openbaar"
 }
